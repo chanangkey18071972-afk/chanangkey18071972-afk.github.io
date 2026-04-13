@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Bootstrap Landing Page</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+        <style>
+            img {
+                width: 100%;
+                height: auto;
+                margin: 10px 0;
+            }
+            /* FLIP CARD */
+            body {
+                background-image: url("../image/1500530855697-b586d89ba3ee.jpg");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+
+            .my-img {
+                position: relative;
+                width: 200px;
+                height: 200px;
+                perspective: 1000px;
+                margin: 0 auto;
+            }
+
+            .flip-inner {
+                width: 100%;
+                height: 100%;
+                position: relative;
+                transition: 0.6s;
+                transform-style: preserve-3d;
+            }
+
+            .my-img:hover .flip-inner {
+                transform: rotateY(180deg);
+            }
+
+            .flip-front,
+            .flip-back {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                backface-visibility: hidden;
+                border-radius: 10px;
+                overflow: hidden;
+            }
+
+            .flip-front img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .flip-back {
+                color: white;
+                transform: rotateY(180deg);
+            }
+            p {
+                padding-top: 10px;
+            }
+            .navbar {
+                background-color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="navbarContainer" class="container-fluid bg-dark">
+            <nav class="navbar navbar-expand-lg pt-0 navbar-dark fixed-top">
+                <div class="container navbar-dark">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <a href="#" class="navbar-brand">My Portfolio</a>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Home"><h3>Home</h3></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#About"><h3>About</h3></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Education"><h3>Education</h3></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Contact"><h3>Contact</h3></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <section class="hero-section">
+            <div id="Home">
+                <div class="container-fluid">
+                    <div class="container text-center py-5">
+                        <h1 class="display-3 text-white">Alvin Chan Hwa Teck</h1>
+                        <p class="fs-4 text-white">The Forward College Student</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="our-features">
+            <div id="About">
+                <div class="container">
+                    <h2 class="text-center py-5 text-white">About Me</h2>
+                    <div class="row">
+                        <!-- col-md 可以换照片 -->
+                        <div class="col-md-4">
+                            <div class="card w-100 text-center">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-emoji-surprise-fill display-2 text-primary"></i>
+                                    <h5 class="card-title fs-3">
+                                        <div class="my-img">
+                                            <!--转转的-->
+                                            <div class="flip-inner">
+                                                <div class="flip-front">
+                                                    <img src="../image/spiderman.jpeg" alt="spiderman" />
+                                                </div>
+                                                <div class="flip-back d-flex justify-content-center align-items-center flex-column">
+                                                    <img src="../image/ultraman.jpeg" alt="Feature Image" />
+                                                    <a href="#" class="btn btn-light btn-sm mt-2">View</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </h5>
+                                    <p class="card-text">Spider-Man and Ultraman is my childhood memories.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card w-100">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-emoji-sunglasses display-2 text-primary"></i>
+                                    <h5 class="card-title fs-3">The Handsome Guys</h5>
+                                    <div class="my-img">
+                                        <div class="flip-inner">
+                                            <div class="flip-front">
+                                                <img src="../image/p2.jpeg" />
+                                            </div>
+                                            <div class="flip-back d-flex justify-content-center align-items-center flex-column">
+                                                <img src="../image/p6.jepg.jpeg" alt="" />
+                                                <a href="#" class="btn btn-light btn-sm mt-2">View</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="card-text">18 years old, born in Sabah, living in Alor Setar</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card w-100">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-emoji-kiss-fill display-2 text-primary"></i>
+                                    <h5 class="card-title fs-3">My hobby</h5>
+                                    <div class="my-img">
+                                        <div class="flip-inner">
+                                            <div class="flip-front">
+                                                <img src="../image/p4.jpeg" alt="" />
+                                            </div>
+                                            <div class="flip-back d-flex justify-content-center align-items-center flex-column">
+                                                <img src="../image/p7.jepg.jpeg" alt="" />
+                                                <a href="#" class="btn btn-light btn-sm mt-2">View</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="card-text">I like badminton and snooker because they improve my concentration.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container-fluid pb-5">
+                <div id="Education">
+                    <div class="container">
+                        <h2 class="text-center pt-5 pb-4 text-white">Forward College</h2>
+                        <div class="alert alert-success" role="alert">
+                            <h3 class="">ADDRESS</h3>
+                            <p>2, Lebuh Acheh, George Town, 10300 George Town Timur Laut, Pulau Pinang 10300</p>
+                            <hr class="border-dark" />
+                            <h3 class="class">CONTACT INFO</h3>
+                            <p>alvinthehandsomeboy@gmail.com</p>
+                            <p>+60123-456-789</p>
+                            <hr class="border-dark" />
+                            <h3 class="class">FOLLOW MY INSTAGRAM</h3>
+                            <p>0__alvin_8</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact-us">
+            <div class="container pt-5">
+                <div id="Contact">
+                    <h2 class="text-center text-white">Contact Us</h2>
+                    <div class="container pb-5">
+                        <form>
+                            <div class="form-group text-white">
+                                <h3>Name :</h3>
+                                <input type="text" class="form-control my-2" placeholder="Use your real name,not your gaming ID bro" />
+                            </div>
+                            <div class="form-group text-white">
+                                <h3>Email :</h3>
+                                <input type="email" class="form-control my-2" placeholder="Use your real email,not the one you forgot the passwaord" />
+                            </div>
+                            <div class="form-group text-white">
+                                <h3>Messege</h3>
+                                <textarea name="message" id="message" class="form-control my-2" rows="4" placeholder="Please write a useful message,not random letters like (blablabla hahaha)"></textarea>
+                            </div>
+                            <div class="d-flex">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="container-fluid bg-dark py-4">
+                <div class="container text-center">
+                    <div class="d-flex justify-content-center pb-2">
+                        <i class="bi bi-facebook text-white px-2"></i>
+                        <i class="bi bi-twitter text-white px-2"></i>
+                        <i class="bi bi-instagram text-white px-2"></i>
+                        <i class="bi bi-linkedin text-white px-2"></i>
+                    </div>
+                    <p class="text-white text-center">&copy; 2026 Alvin First Portfolio</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
